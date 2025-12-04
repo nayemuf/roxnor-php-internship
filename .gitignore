@@ -1,0 +1,22 @@
+# Vendor
+/vendor/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker volumes (optional - if you want to ignore)
+# docker/mysql/

@@ -1,0 +1,11 @@
+{
+    "name": "roxnor/app",
+    "description": "Roxnor PHP MVC Application",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}
